@@ -1,0 +1,23 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+		https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="address" class="com.jsp.Address">
+        <constructor-arg value="Delhi"/>
+        <constructor-arg value="India"/>
+    </bean>
+
+    <bean id="customer" class="com.jsp.Customer">
+        <constructor-arg value="1"/>
+        <constructor-arg value="Muskan"/>
+        <constructor-arg ref="address"/>
+    </bean>
+
+    <bean id="order" class="com.jsp.Order">
+        <constructor-arg value="5001"/>
+        <constructor-arg value="Laptop"/>
+        <constructor-arg ref="customer"/>
+    </bean>
+
+</beans>
